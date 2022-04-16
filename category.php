@@ -1,4 +1,3 @@
-<?php 
-    include "./frontend/navbar.php";
-    include "./frontend/footer.php";
-?>
+<?php include "./frontend/header.php"; ?>
+
+<?php include "./frontend/footer.php"?>
