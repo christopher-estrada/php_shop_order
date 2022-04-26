@@ -2,6 +2,7 @@ DROP DATABASE IF EXISTS `shop_order`;
 CREATE DATABASE `shop_order`;
 USE `shop_order`;
 
+
 CREATE TABLE tb_cart
 (
   username   varchar(255) NOT NULL,
@@ -31,24 +32,26 @@ CREATE TABLE tb_customer
 
 CREATE TABLE tb_order
 (
-  id_order         int(11)      NOT NULL AUTO_INCREMENT,
-  status           VARCHAR(50)  NOT NULL,
-  order_date       DATE         NOT NULL,
-  shipped_date     DATE         NULL    ,
-  process_date     DATE         NULL    ,
-  name_customer    varchar(255) NOT NULL,
-  phone_customer   VARCHAR(11)  NOT NULL,
-  address_customer VARCHAR(255) NOT NULL,
-  username         varchar(255) NOT NULL,
+  id_order          char(10)     NOT NULL,
+  username          varchar(255) NOT NULL,
+  name_customer     varchar(255) NOT NULL,
+  phone_customer    VARCHAR(11)  NOT NULL,
+  address_customer  VARCHAR(255) NOT NULL,
+  email_customer    varchar(255) NULL    ,
+  city_customer     varchar(50)  NOT NULL,
+  province_customer varchar(50)  NOT NULL,
+  status            VARCHAR(50)  NOT NULL,
+  order_date        DATE         NOT NULL,
+  shipped_date      DATE         NULL    ,
+  process_date      DATE         NULL    ,
   PRIMARY KEY (id_order)
 );
 
 CREATE TABLE tb_order_details
 (
-  quantity   int     NOT NULL,
-  price      float   NOT NULL,
-  id_order   int(11) NOT NULL,
-  id_product int(11) NOT NULL
+  id_order   char(10) NOT NULL,
+  id_product int(11)  NOT NULL,
+  amount     int      NOT NULL,
 );
 
 CREATE TABLE tb_product
