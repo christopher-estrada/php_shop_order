@@ -3,8 +3,8 @@
     "version": "2.2.11",
     "width": 2000,
     "height": 2000,
-    "scrollTop": -1,
-    "scrollLeft": -2,
+    "scrollTop": -161.33333333333334,
+    "scrollLeft": -161.3333333333337,
     "zoomLevel": 1,
     "show": {
       "tableComment": true,
@@ -143,7 +143,7 @@
           "active": false,
           "left": 1201.75,
           "top": 497.25,
-          "zIndex": 4,
+          "zIndex": 3,
           "widthName": 69.9326171875,
           "widthComment": 60
         },
@@ -458,7 +458,7 @@
           "active": false,
           "left": 108.2777,
           "top": 534.6388,
-          "zIndex": 3,
+          "zIndex": 2,
           "widthName": 60,
           "widthComment": 60
         },
@@ -681,7 +681,7 @@
           "active": false,
           "left": 712,
           "top": 217.5,
-          "zIndex": 2,
+          "zIndex": 1,
           "widthName": 63.4326171875,
           "widthComment": 60
         },
@@ -833,9 +833,9 @@
         ],
         "ui": {
           "active": false,
-          "left": 34.75,
+          "left": 33.75,
           "top": 188.5,
-          "zIndex": 1,
+          "zIndex": 7,
           "widthName": 60,
           "widthComment": 60
         },
@@ -920,7 +920,7 @@
           "active": false,
           "left": 674,
           "top": 614.75,
-          "zIndex": 5,
+          "zIndex": 4,
           "widthName": 95.22802734375,
           "widthComment": 60
         },
@@ -1002,10 +1002,10 @@
           }
         ],
         "ui": {
-          "active": true,
+          "active": false,
           "left": 326,
           "top": 0,
-          "zIndex": 19,
+          "zIndex": 5,
           "widthName": 60,
           "widthComment": 60
         },
@@ -1107,7 +1107,7 @@
           "columnIds": [
             "b523086f-a508-4ed8-aa86-9282546b18c5"
           ],
-          "x": 216.09814453125,
+          "x": 215.09814453125,
           "y": 380.5,
           "direction": "bottom"
         },
@@ -1133,7 +1133,7 @@
           "columnIds": [
             "b523086f-a508-4ed8-aa86-9282546b18c5"
           ],
-          "x": 216.09814453125,
+          "x": 215.09814453125,
           "y": 188.5,
           "direction": "top"
         },
